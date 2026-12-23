@@ -1,0 +1,492 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scheme Detail View — Gov Scheme Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1b3df1b2bf950012===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#EAB308',
+        'on-accent': '#1A1B23',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#1D2C63',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCF',
+        'light-on-tertiary-container': '#390C00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#EAE7DF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2EB',
+        'light-surface-container': '#EFECE3',
+        'light-surface-container-high': '#E8E4DA',
+        'light-surface-container-highest': '#E0DCD0',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#D5D1C5',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F5F2EB',
+        'light-inverse-primary': '#B7C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Outfit:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (Identical Shell) -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-gutter-lg py-4">
+        <a href="../scheme-portal/GovSchemeAssistant.html" class="flex min-w-0 items-center gap-3">
+          <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+          </span>
+          <div class="flex min-w-0 flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">Gov Scheme Assistant</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant truncate">Public Welfare Scheme Finder</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+          <a href="../scheme-portal/GovSchemeAssistant.html#eligibility" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Eligibility Checker</a>
+          <a href="../scheme-portal/GovSchemeAssistant.html#schemes" class="font-label text-label-lg text-light-primary transition-colors duration-state-change">Schemes</a>
+          <a href="../scheme-portal/GovSchemeAssistant.html#documents" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Document Checklist</a>
+          <a href="../scheme-portal/GovSchemeAssistant.html#tracking" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Track Application</a>
+        </nav>
+
+        <div class="flex shrink-0 items-center gap-3">
+          <!-- Multilingual Switcher -->
+          <div role="group" aria-label="Language selector" class="hidden sm:inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-low p-1">
+            <button type="button" data-lang="en" class="lang-btn rounded-full bg-light-primary px-3 py-1 font-label text-label-sm text-light-on-primary transition-colors duration-state-change">English</button>
+            <button type="button" data-lang="kn" class="lang-btn rounded-full px-3 py-1 font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">ಕನ್ನಡ</button>
+            <button type="button" data-lang="hi" class="lang-btn rounded-full px-3 py-1 font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">हिन्दी</button>
+          </div>
+
+          <a href="../user-profile-dashboard/UserProfileDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg" class="whitespace-nowrap">Ramesh Kumar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <div class="mx-auto max-w-7xl px-gutter-lg py-gutter-xl flex flex-col gap-8">
+
+        <!-- Contextual Back Link & Scheme Header -->
+        <div class="flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <a href="../scheme-portal/GovSchemeAssistant.html#schemes" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:underline">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>Back to Recommended Schemes</span>
+            </a>
+
+            <span class="font-mono text-mono-md text-light-on-surface-variant">Ministry of Labour &amp; Employment</span>
+          </div>
+
+          <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 md:p-8 shadow-sm flex flex-col gap-6">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="flex flex-col gap-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span class="font-mono text-mono-md text-light-primary">PM-SYM</span>
+                  <span class="rounded-full border border-light-outline-variant bg-light-surface-container-low px-3 py-1 font-label text-label-sm text-light-on-surface">Old-Age Pension</span>
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-success-container px-3 py-1 font-label text-label-sm text-on-success-container">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">Eligible for Your Profile</span>
+                  </span>
+                </div>
+
+                <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                  Pradhan Mantri Shram Yogi Maandhan (PM-SYM)
+                </h1>
+
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                  A guaranteed government pension scheme for unorganized-sector workers. Contribute a small monthly amount during your working years and receive ₹3,000 every month after age 60.
+                </p>
+              </div>
+
+              <div class="flex shrink-0 flex-col sm:flex-row lg:flex-col gap-3">
+                <a href="https://maandhan.in" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3.5 font-label text-label-lg text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg" class="whitespace-nowrap">Apply on Official Portal</span>
+                </a>
+                <a href="../user-profile-dashboard/UserProfileDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-6 py-3 font-label text-label-lg text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-lg" class="whitespace-nowrap">Track Existing Application</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 4 Key Attributes -->
+            <dl class="grid grid-cols-2 lg:grid-cols-4 gap-4 border-t border-light-outline-variant pt-6">
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4">
+                <dt class="font-label text-label-sm text-light-on-surface-variant">Assured Monthly Pension</dt>
+                <dd class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">₹3,000 / mo</dd>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4">
+                <dt class="font-label text-label-sm text-light-on-surface-variant">Your Contribution (Age 32)</dt>
+                <dd class="font-headline text-headline-md text-light-primary tabular-nums mt-1">₹120 / mo</dd>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4">
+                <dt class="font-label text-label-sm text-light-on-surface-variant">Entry Age Window</dt>
+                <dd class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">18–40 years</dd>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4">
+                <dt class="font-label text-label-sm text-light-on-surface-variant">Monthly Income Limit</dt>
+                <dd class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">Up to ₹15,000</dd>
+              </div>
+            </dl>
+          </section>
+        </div>
+
+        <!-- 2-Column Detail Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left Column: Benefits, Eligibility Rules & Contribution Table -->
+          <div class="lg:col-span-7 flex flex-col gap-8">
+
+            <!-- Key Benefits -->
+            <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 shadow-sm flex flex-col gap-4">
+              <h2 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">Key Benefits &amp; Family Protection</h2>
+              <ul class="flex flex-col gap-3">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-success text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-title text-title-md text-light-on-surface">Guaranteed ₹3,000 Monthly Pension</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant">Deposited directly into your savings bank account every month starting at age 60.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-success text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-title text-title-md text-light-on-surface">Equal 1:1 Government Match</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant">The Central Government matches your monthly contribution rupee-for-rupee into your pension account.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-success text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-title text-title-md text-light-on-surface">50% Family Pension for Spouse</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant">If the worker passes away while receiving pension, their spouse receives ₹1,500 per month for life.</p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Eligibility Criteria Matched Against Profile -->
+            <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 shadow-sm flex flex-col gap-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">Eligibility Criteria</h2>
+                <span class="font-label text-label-sm text-success">All 4 Criteria Matched</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-4 rounded border border-light-outline-variant bg-light-surface p-3.5">
+                  <span class="font-body text-body-md text-light-on-surface">Unorganized-sector worker (Construction, Vendor, Domestic, etc.)</span>
+                  <span class="font-label text-label-sm text-on-success-container bg-success-container rounded-full px-3 py-1 shrink-0">Matched</span>
+                </div>
+                <div class="flex items-center justify-between gap-4 rounded border border-light-outline-variant bg-light-surface p-3.5">
+                  <span class="font-body text-body-md text-light-on-surface">Entry age between 18 and 40 years (Your age: 32)</span>
+                  <span class="font-label text-label-sm text-on-success-container bg-success-container rounded-full px-3 py-1 shrink-0">Matched</span>
+                </div>
+                <div class="flex items-center justify-between gap-4 rounded border border-light-outline-variant bg-light-surface p-3.5">
+                  <span class="font-body text-body-md text-light-on-surface">Monthly income ₹15,000 or below (Your income: ₹12,000)</span>
+                  <span class="font-label text-label-sm text-on-success-container bg-success-container rounded-full px-3 py-1 shrink-0">Matched</span>
+                </div>
+                <div class="flex items-center justify-between gap-4 rounded border border-light-outline-variant bg-light-surface p-3.5">
+                  <span class="font-body text-body-md text-light-on-surface">Not enrolled in EPFO, ESIC, or NPS, and not an income tax payer</span>
+                  <span class="font-label text-label-sm text-on-success-container bg-success-container rounded-full px-3 py-1 shrink-0">Eligible</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Monthly Contribution Chart by Age -->
+            <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 shadow-sm flex flex-col gap-4">
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">Monthly Contribution by Entry Age</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Your monthly amount stays fixed from the day you join until age 60.</p>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">
+                      <th class="py-3 pr-4">Entry Age</th>
+                      <th class="py-3 px-4">Your Contribution</th>
+                      <th class="py-3 px-4">Govt. Match</th>
+                      <th class="py-3 pl-4">Total Monthly Deposit</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant font-body text-body-md tabular-nums">
+                    <tr>
+                      <td class="py-3 pr-4">18 years</td>
+                      <td class="py-3 px-4">₹55</td>
+                      <td class="py-3 px-4">₹55</td>
+                      <td class="py-3 pl-4 font-title text-title-md">₹110</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 pr-4">25 years</td>
+                      <td class="py-3 px-4">₹80</td>
+                      <td class="py-3 px-4">₹80</td>
+                      <td class="py-3 pl-4 font-title text-title-md">₹160</td>
+                    </tr>
+                    <tr class="bg-light-secondary-container/40">
+                      <td class="py-3 pr-4 font-title text-title-md text-light-primary">32 years (You)</td>
+                      <td class="py-3 px-4 font-title text-title-md text-light-primary">₹120</td>
+                      <td class="py-3 px-4 font-title text-title-md text-light-primary">₹120</td>
+                      <td class="py-3 pl-4 font-title text-title-md text-light-primary">₹240</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 pr-4">40 years</td>
+                      <td class="py-3 px-4">₹200</td>
+                      <td class="py-3 px-4">₹200</td>
+                      <td class="py-3 pl-4 font-title text-title-md">₹400</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- Right Column: Required Documents & Step-by-Step Enrolment -->
+          <aside class="lg:col-span-5 flex flex-col gap-6">
+
+            <!-- Document Checklist -->
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 shadow-sm flex flex-col gap-4">
+              <div class="flex items-center justify-between gap-2">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Required Documents</h2>
+                <span id="detail-doc-badge" class="inline-flex items-center rounded-full bg-success-container px-3 py-1 font-label text-label-sm text-on-success-container tabular-nums">3 of 4 Ready</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Carry original copies when visiting a Common Service Centre (CSC).</p>
+
+              <div class="flex flex-col gap-2.5">
+                <label class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-3.5 cursor-pointer hover:border-light-primary">
+                  <input type="checkbox" checked class="detail-doc-check h-5 w-5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Aadhaar Card (with mobile number linked)</span>
+                </label>
+                <label class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-3.5 cursor-pointer hover:border-light-primary">
+                  <input type="checkbox" checked class="detail-doc-check h-5 w-5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Savings / Jan Dhan Bank Passbook (with IFSC)</span>
+                </label>
+                <label class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-3.5 cursor-pointer hover:border-light-primary">
+                  <input type="checkbox" checked class="detail-doc-check h-5 w-5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Active Mobile Phone for OTP Verification</span>
+                </label>
+                <label class="flex items-center gap-3 rounded border border-light-outline-variant bg-light-surface p-3.5 cursor-pointer hover:border-light-primary">
+                  <input type="checkbox" class="detail-doc-check h-5 w-5 rounded border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Income Self-Declaration (≤ ₹15,000/month)</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step-by-Step Enrolment Guide -->
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 shadow-sm flex flex-col gap-5">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">How to Enrol Step-by-Step</h2>
+              <ol class="flex flex-col gap-4">
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">1</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-title text-title-md text-light-on-surface">Visit CSC or maandhan.in</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Go to your nearest Common Service Centre or open the official portal on your phone.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">2</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-title text-title-md text-light-on-surface">Complete Aadhaar e-KYC</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Verify your identity using OTP or fingerprint at the CSC desk.</span>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">3</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-title text-title-md text-light-on-surface">Authorize Bank Auto-Debit</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant">Pay your first ₹120 contribution and download your Shram Yogi Pension Card immediately.</span>
+                  </div>
+                </li>
+              </ol>
+
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex items-start gap-3">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">support_agent</span>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Questions about PM-SYM? Call the toll-free helpline at <strong class="font-mono text-mono-md text-light-on-surface tabular-nums">14434</strong> (Monday–Saturday, 8 AM–8 PM).
+                </p>
+              </div>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer (Identical Shell) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-gutter-lg py-6">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          Gov Scheme Assistant helps unorganized-sector workers check eligibility and prepare documents. Final enrolment takes place on official Government of India portals.
+        </p>
+        <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Helpline: 14434</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll(".detail-doc-check").forEach(cb => {
+      cb.addEventListener("change", () => {
+        const total = document.querySelectorAll(".detail-doc-check").length;
+        const checked = document.querySelectorAll(".detail-doc-check:checked").length;
+        document.getElementById("detail-doc-badge").textContent = `${checked} of ${total} Ready`;
+      });
+    });
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll(".lang-btn").forEach(b => {
+          b.className = b.dataset.lang === lang
+            ? "lang-btn rounded-full bg-light-primary px-3 py-1 font-label text-label-sm text-light-on-primary transition-colors duration-state-change"
+            : "lang-btn rounded-full px-3 py-1 font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change";
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

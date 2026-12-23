@@ -1,0 +1,163 @@
+{
+  "profile": {
+    "isSignedIn": false,
+    "name": "Ramesh Kumar",
+    "mobile": "+91 98450 23190",
+    "age": 32,
+    "occupation": "construction",
+    "income": 12000,
+    "location": "Karnataka",
+    "uan": "3148-9022-4517",
+    "bankAccount": "SBI •••• 4821"
+  },
+  "documents": [
+    {
+      "id": "aadhaar",
+      "title": "Aadhaar Card (Original + Mobile Link)",
+      "detailTitle": "Aadhaar Card (with mobile number linked)",
+      "profileTitle": "Aadhaar Card (Mobile Linked)",
+      "description": "Required for e-KYC identity verification across all pension and insurance schemes.",
+      "checked": true
+    },
+    {
+      "id": "bank",
+      "title": "Savings Bank Account / Jan Dhan Passbook",
+      "detailTitle": "Savings / Jan Dhan Bank Passbook (with IFSC)",
+      "profileTitle": "Jan Dhan / Savings Bank Passbook",
+      "description": "Account number and IFSC code for monthly auto-debit and direct benefit transfer.",
+      "checked": true
+    },
+    {
+      "id": "mobile",
+      "title": "Active Mobile Number",
+      "detailTitle": "Active Mobile Phone for OTP Verification",
+      "profileTitle": "e-Shram UAN Card",
+      "description": "Receives one-time password (OTP) and SMS status updates on your application.",
+      "checked": true
+    },
+    {
+      "id": "income",
+      "title": "Occupation / Income Self-Declaration or e-Shram UAN",
+      "detailTitle": "Income Self-Declaration (≤ ₹15,000/month)",
+      "profileTitle": "Income Self-Declaration Form",
+      "description": "Confirms unorganized-sector work status and monthly income under ₹15,000.",
+      "checked": true
+    }
+  ],
+  "applications": [
+    {
+      "referenceId": "SYM-KA-2026-8841",
+      "schemeId": "pm-sym",
+      "schemeCode": "PM-SYM",
+      "schemeName": "PM Shram Yogi Maandhan (PM-SYM)",
+      "tagline": "Guaranteed ₹3,000/month pension after age 60",
+      "statusLabel": "Bank Verification",
+      "statusVariant": "warning",
+      "statusIcon": "schedule",
+      "metrics": [
+        {
+          "label": "Monthly Pension",
+          "value": "₹3,000 / mo"
+        },
+        {
+          "label": "Your Contribution",
+          "value": "₹110 / mo"
+        },
+        {
+          "label": "Submitted On",
+          "value": "10 Dec 2026"
+        }
+      ],
+      "timeline": [
+        {
+          "label": "1. Aadhaar e-KYC & e-Shram UAN verified",
+          "status": "done"
+        },
+        {
+          "label": "2. Bank auto-debit mandate confirmation in progress",
+          "status": "pending"
+        },
+        {
+          "label": "3. Shram Yogi Pension Card issued via SMS",
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "referenceId": "SB-KA-2026-4410",
+      "schemeId": "pmsby",
+      "schemeCode": "PMSBY",
+      "schemeName": "PM Suraksha Bima Yojana (PMSBY)",
+      "tagline": "Accidental death and disability cover",
+      "statusLabel": "Active Cover",
+      "statusVariant": "success",
+      "statusIcon": "check_circle",
+      "metrics": [
+        {
+          "label": "Coverage",
+          "value": "₹2,00,000"
+        },
+        {
+          "label": "Annual Fee",
+          "value": "₹20 / year"
+        },
+        {
+          "label": "Next Renewal",
+          "value": "31 May 2027"
+        }
+      ],
+      "timeline": [
+        {
+          "label": "1. Bank consent form verified",
+          "status": "done"
+        },
+        {
+          "label": "2. ₹20 annual premium auto-debited",
+          "status": "done"
+        },
+        {
+          "label": "3. Active insurance certificate issued",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "referenceId": "3148-9022-4517",
+      "schemeId": "e-shram",
+      "schemeCode": "UAN 3148-9022-4517",
+      "schemeName": "e-Shram National Worker Card",
+      "tagline": "Universal worker ID with free accidental cover",
+      "statusLabel": "Active ID",
+      "statusVariant": "success",
+      "statusIcon": "check_circle",
+      "metrics": [
+        {
+          "label": "Accident Cover",
+          "value": "₹2,00,000"
+        },
+        {
+          "label": "Registration Fee",
+          "value": "₹0 (Free)"
+        },
+        {
+          "label": "Card Status",
+          "value": "Verified"
+        }
+      ],
+      "timeline": [
+        {
+          "label": "1. Aadhaar OTP verification completed",
+          "status": "done"
+        },
+        {
+          "label": "2. Occupation & bank IFSC linked",
+          "status": "done"
+        },
+        {
+          "label": "3. 12-digit UAN card issued",
+          "status": "done"
+        }
+      ]
+    }
+  ]
+}
